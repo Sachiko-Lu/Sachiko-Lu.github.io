@@ -3,8 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jiashu Lu</title>
-    <link rel="stylesheet" href="styles.css?v=research-1">
+    <title>Jiashu Lu · Computational and Applied Mathematics</title>
+    <meta name="description" content="Jiashu Lu, Associate Professor at Xi'an University of Technology. Research in nonlocal mathematics, mechanics and structure-preserving algorithms.">
+    <link rel="icon" type="image/svg+xml" href="assets/sakura.svg">
+    <link rel="stylesheet" href="styles.css?v=sakura-1">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Zen+Maru+Gothic:wght@400;500&display=swap" rel="stylesheet">
 </head>
@@ -21,25 +23,28 @@
             </div>
             <div class="favorite-lyric" lang="ja">
                 <span class="lyric-decoration" aria-hidden="true"></span>
-                <p><span>君の指先の中には、</span><span class="lyric-second-line">たぶん神様が住んでいる</span></p>
+                <p><span>「君の指先の中には、</span><span>たぶん神様が住んでいる」</span></p>
                 <span class="lyric-decoration" aria-hidden="true"></span>
             </div>
         </div>
     </header>
 
-    <nav>
+    <nav aria-label="Page sections">
         <div class="container">
-            <ul class="nav-links">
+            <ul class="nav-links" id="section-menu">
                 <li><a href="#about" class="active">Biography</a></li>
-                <li><a href="#education">Education & Work</a></li>
                 <li><a href="#research">Research</a></li>
-                <li><a href="#latest-news">News</a></li>
                 <li><a href="#publications">Publications</a></li>
-                <li><a href="#funding">Fundings</a></li>
+                <li><a href="#latest-news">News</a></li>
+                <li><a href="#education">Education &amp; Work</a></li>
+                <li><a href="#funding">Funding</a></li>
                 <li><a href="#teaching">Teaching</a></li>
-                <li><a href="#services">Services</a></li>
+                <li><a href="#services">Academic Services</a></li>
                 <li><a href="#location">Contact</a></li>
             </ul>
+            <button class="nav-toggle" type="button" aria-controls="section-menu" aria-expanded="false" aria-label="More sections">
+                <span></span><span></span><span></span>
+            </button>
         </div>
     </nav>
 
@@ -48,105 +53,12 @@
             <div class="container">
                 <h2 class="section-title">Biography</h2>
                 <div class="about-content">
-                    <p><b>Jiashu Lu</b> is currently work at the <a href="https://math.xaut.edu.cn">School of Mathematics, Xi'an University of Technology</a>. This is his academic homepage, built with HTML and CSS, and powered by JSON data.</p>
-                    <div class="destroy-page-entry">
-                        <a
-                            class="destroy-page-button"
-                            href="https://destroy.spritefusion.com/?from=badge&amp;url=https%3A%2F%2Fjslu.tech%2F"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            <span class="destroy-page-spark" aria-hidden="true">✦</span>
-                            <i class="fas fa-hammer" aria-hidden="true"></i>
-                            <span>Destroy My Page</span>
-                            <span class="destroy-page-spark" aria-hidden="true">✦</span>
-                        </a>
+                    <p>I am an Associate Professor in the <a href="https://math.xaut.edu.cn/">School of Mathematics at Xi'an University of Technology</a>. My research lies at the intersection of computational mathematics, numerical analysis, and mechanics, with a particular interest in nonlocal models and structure-preserving algorithms.</p>
+                    <div class="bio-actions">
+                        <button class="btn btn-primary" id="download-cv" type="button"><i class="fas fa-file-arrow-down" aria-hidden="true"></i>Download CV</button>
+                        <a class="btn btn-secondary" href="mailto:jslu@xaut.edu.cn"><i class="far fa-envelope" aria-hidden="true"></i>Contact Me</a>
                     </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="education" class="section">
-            <div class="container">
-                <h2 class="section-title">Education & Work</h2>
-                <div class="timeline">
-                    <div class="timeline-item">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <div class="edu-content-wrapper">
-                                <div class="edu-text">
-                                    <h3>Associate Professor @ Xi'an University of Technology (XUT)</h3>
-                                    <p class="timeline-date">May. 2026 - Now</p>
-                                    
-                                </div>
-                                <div class="school-logo">
-                                    <img src="assets/xaut.png" alt="Northern Technical University" class="edu-logo">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="timeline-item">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <div class="edu-content-wrapper">
-                                <div class="edu-text">
-                                    <h3>Senior Engineer @ Xi'an Modern Control Technology Research Institute</h3>
-                                    <p class="timeline-date">Jan. 2026 - May. 2026</p>
-                                    
-                                </div>
-                                <div class="school-logo">
-                                    <img src="assets/bq.jpg" alt="Northern Technical University" class="edu-logo">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="timeline-item">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <div class="edu-content-wrapper">
-                                <div class="edu-text">
-                                    <h3>Engineer @ Xi'an Modern Control Technology Research Institute</h3>
-                                    <p class="timeline-date">Jul. 2023 - Dec. 2025</p>
-                                    
-                                </div>
-                                <div class="school-logo">
-                                    <img src="assets/bq.jpg" alt="Northern Technical University" class="edu-logo">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="timeline-item">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <div class="edu-content-wrapper">
-                                <div class="edu-text">
-                                    <h3>PhD @ Northwestern Polytechnical University (NWPU)</h3>
-                                    <p class="timeline-date">Sep. 2018 - Jul. 2023</p>
-                                    <p>Mathematics</p>
-                                    <p>Supervisor: <a href="https://scholar.google.com/citations?user=qy_S1N8AAAAJ&hl=zh-CN">Prof. Yufeng Nie</a> </p>
-                                </div>
-                                <div class="school-logo">
-                                    <img src="assets/npu.jpg" alt="West Coast University" class="edu-logo">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="timeline-item">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <div class="edu-content-wrapper">
-                                <div class="edu-text">
-                                    <h3>Bs @ Northwestern Polytechnical University (NWPU)</h3>
-                                    <p class="timeline-date">Sep. 2014 - Jul. 2018</p>
-                                    <p>Applied Mathematics</p>
-                                    
-                                </div>
-                                <div class="school-logo">
-                                    <img src="assets/npu.jpg" alt="Northern Technical University" class="edu-logo">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+                    <p class="cv-status" role="status" aria-live="polite"></p>
                 </div>
             </div>
         </section>
@@ -201,22 +113,10 @@
             </div>
         </section>
 
-        <section id="latest-news" class="section">
-            <div class="container">
-                <h2 class="section-title">Latest News</h2>
-                <div id="news-container" class="news-list">
-                    <!-- News items will be dynamically loaded here from news.json -->
-                </div>
-                <div class="view-all-news">
-                    <a href="pages/all-news.html" class="btn btn-primary"><i class="fas fa-list"></i> View All News</a>
-                </div>
-            </div>
-        </section>
-
         <section id="publications" class="section">
             <div class="container">
                 <h2 class="section-title">Featured Publications</h2>
-                <p class="section-description"><sup>#</sup>equal contribution, *corresponding author.</p>
+                <p class="section-description"><sup>#</sup> Equal contribution &nbsp;·&nbsp; * Corresponding author</p>
                 <div class="publication-filter">
                     <button class="filter-btn active" data-filter="all">All</button>
                     <button class="filter-btn" data-filter="preprint">Preprints</button>
@@ -235,23 +135,111 @@
             </div>
         </section>
 
+        <section id="latest-news" class="section">
+            <div class="container">
+                <h2 class="section-title">Latest News</h2>
+                <div id="news-container" class="news-list">
+                    <!-- News items will be dynamically loaded here from news.json -->
+                </div>
+                <div class="view-all-news">
+                    <a href="pages/all-news.html" class="btn btn-primary"><i class="fas fa-list"></i> View All News</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="section">
+            <div class="container">
+                <h2 class="section-title">Education &amp; Work</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="edu-content-wrapper">
+                                <div class="edu-text">
+                                    <h3>Associate Professor · Xi'an University of Technology (XUT)</h3>
+                                    <p class="timeline-date">May 2026 – Present</p>
+                                </div>
+                                <div class="school-logo">
+                                    <img src="assets/xaut.png" alt="" class="edu-logo">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="edu-content-wrapper">
+                                <div class="edu-text">
+                                    <h3>Senior Engineer · Xi'an Modern Control Technology Research Institute</h3>
+                                    <p class="timeline-date">Jan. 2026 – May 2026</p>
+                                </div>
+                                <div class="school-logo">
+                                    <img src="assets/bq.jpg" alt="" class="edu-logo">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="edu-content-wrapper">
+                                <div class="edu-text">
+                                    <h3>Engineer · Xi'an Modern Control Technology Research Institute</h3>
+                                    <p class="timeline-date">Jul. 2023 – Dec. 2025</p>
+                                </div>
+                                <div class="school-logo">
+                                    <img src="assets/bq.jpg" alt="" class="edu-logo">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="edu-content-wrapper">
+                                <div class="edu-text" data-degree>
+                                    <h3>Ph.D. · Northwestern Polytechnical University (NWPU)</h3>
+                                    <p class="timeline-date">Sep. 2018 – Jul. 2023</p>
+                                    <p>Mathematics</p>
+                                    <p>Supervisor: <a href="https://scholar.google.com/citations?user=qy_S1N8AAAAJ&hl=zh-CN">Prof. Yufeng Nie</a> </p>
+                                </div>
+                                <div class="school-logo">
+                                    <img src="assets/npu.jpg" alt="" class="edu-logo">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="edu-content-wrapper">
+                                <div class="edu-text" data-degree>
+                                    <h3>B.Sc. · Northwestern Polytechnical University (NWPU)</h3>
+                                    <p class="timeline-date">Sep. 2014 – Jul. 2018</p>
+                                    <p>Applied Mathematics</p>
+                                </div>
+                                <div class="school-logo">
+                                    <img src="assets/npu.jpg" alt="" class="edu-logo">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <section id="funding" class="section">
             <div class="container">
-                <h2 class="section-title">Fundings</h2>
+                <h2 class="section-title">Funding</h2>
                 <div class="funding-list">
-                    
                     <div class="funding-item">
                         <div class="funding-year"><span class="year-highlight">2025</span></div>
                         <div class="funding-content">
                             <h3>NSFC Young Funding (C)</h3>
                             <p>National Natural Science Foundation of China</p>
-                            <p>Adaptive Model Reduction and Numerical Analysis for Peridynamics (300000¥).</p>
+                            <p>Adaptive Model Reduction and Numerical Analysis for Peridynamics (CNY 300,000).</p>
                         </div>
                     </div>
-                    
-                    
-                    
-                    
                 </div>
             </div>
         </section>
@@ -273,7 +261,7 @@
                         </tbody>
                     </table>
                 </div>
-                <div class="view-all-teaching">
+                <div class="view-all-teaching" hidden>
                     <a href="pages/all-teaching.html" class="btn btn-primary">
                         <i class="fas fa-list"></i> View All Courses
                     </a>
@@ -283,20 +271,15 @@
 
         <section id="services" class="section">
             <div class="container">
-                <h2 class="section-title">Services</h2>
+                <h2 class="section-title">Academic Services</h2>
                 <div class="services-content">
-                
-                    
                     <div class="service-category">
                         <h3>Journal Reviewer</h3>
                         <ul class="service-list">
                             <li>Journal of Computational and Applied Mathematics</li>
-                            <li>Computers & Mathematics with Applications</li>
-                  
+                            <li>Computers &amp; Mathematics with Applications</li>
                         </ul>
                     </div>
-                    
-                
                 </div>
             </div>
         </section>
@@ -307,70 +290,51 @@
                 <div class="location-content">
                     <div class="address-container">
                         <div class="address-info">
+                            <h3>Email</h3>
+                            <p><i class="far fa-envelope" aria-hidden="true"></i><a href="mailto:jslu@xaut.edu.cn">jslu@xaut.edu.cn</a></p>
                             <h3>Office Address</h3>
                             <p><i class="fas fa-map-marker-alt"></i> Xi'an University of Technology, Xi'an, China</p>
                         </div>
                     </div>
                     <div class="map-container">
-                        <iframe 
-                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3299.0670466692395!2d108.99435207599056!3d34.221306408784024!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3663701d68f4e9c1%3A0xa5213ebac58a199a!2z6KW_5a6J55CG5bel5aSn5a2m5puy5rGf5qCh5Yy6!5e0!3m2!1szh-CN!2sjp!4v1778224758864!5m2!1szh-CN!2sjp" 
-                            width="100%" 
-                            
-                            height="400" 
-                            style="border:0;" 
-                            allowfullscreen="" 
-                            loading="lazy" 
+                        <iframe title="Xi’an University of Technology campus"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3299.0670466692395!2d108.99435207599056!3d34.221306408784024!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3663701d68f4e9c1%3A0xa5213ebac58a199a!2z6KW_5a6J55CG5bel5aSn5a2m5puy5rGf5qCh5Yy6!5e0!3m2!1szh-CN!2sjp!4v1778224758864!5m2!1szh-CN!2sjp"
+                            width="100%"
+                            height="224"
+                            style="border:0;"
+                            allowfullscreen=""
+                            loading="lazy"
                             referrerpolicy="no-referrer-when-downgrade">
                         </iframe>
                     </div>
                 </div>
             </div>
-            <br><br><br><br>
-                <div style="width: 15%; height: auto; margin: auto;">
-                    <script type="text/javascript" id="clstr_globe" src="//clustrmaps.com/globe.js?d=Frxy0rfEZDtQqjGbJ_w8LEF-2KVersYTn0A3-GN6BRE"></script>
-                </div>
+            <div class="visitor-globe">
+                <script type="text/javascript" id="clstr_globe" src="//clustrmaps.com/globe.js?d=Frxy0rfEZDtQqjGbJ_w8LEF-2KVersYTn0A3-GN6BRE"></script>
+            </div>
         </section>
     </main>
 
     <footer>
         <div class="container">
-            <p>&copy; <span id="current-year"></span> <a href="https://github.com/dl-m9/academic-homepage-modernism">academic-homepage-modernism</a>. All rights reserved.</p>
+            <p>&copy; <span id="current-year"></span> Jiashu Lu &nbsp;·&nbsp; Theme: <a href="https://github.com/dl-m9/academic-homepage-modernism">academic-homepage-modernism</a></p>
+            <a
+                class="destroy-page-button"
+                href="https://destroy.spritefusion.com/?from=badge&amp;url=https%3A%2F%2Fjslu.tech%2F"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                <span class="destroy-page-spark" aria-hidden="true">✦</span>
+                <i class="fas fa-hammer" aria-hidden="true"></i>
+                <span>Destroy My Page</span>
+                <span class="destroy-page-spark" aria-hidden="true">✦</span>
+            </a>
         </div>
     </footer>
 
-    <script src="script.js?v=20261009-2"></script>
+    <script src="script.js?v=sakura-2"></script>
     <script>
-        // Update copyright year
         document.getElementById('current-year').textContent = new Date().getFullYear();
-        
-        // Mobile navigation horizontal scroll handling
-        document.addEventListener('DOMContentLoaded', function() {
-            const navLinks = document.querySelector('.nav-links');
-            if (navLinks) {
-                // Check if scrollable
-                const checkScrollable = () => {
-                    const isScrollable = navLinks.scrollWidth > navLinks.clientWidth;
-                    document.querySelector('nav .container').classList.toggle('has-scroll', isScrollable);
-                };
-                
-                // Check on load and resize
-                checkScrollable();
-                window.addEventListener('resize', checkScrollable);
-                
-                // Scroll to active link
-                const activeLink = navLinks.querySelector('a.active');
-                if (activeLink) {
-                    const activeLi = activeLink.closest('li');
-                    if (activeLi) {
-                        setTimeout(() => {
-                            // Center the active link
-                            const scrollPos = activeLi.offsetLeft - (navLinks.clientWidth / 2) + (activeLi.offsetWidth / 2);
-                            navLinks.scrollLeft = Math.max(0, scrollPos);
-                        }, 100);
-                    }
-                }
-            }
-        });
     </script>
 </body>
-</html> 
+</html>

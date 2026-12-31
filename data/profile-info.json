@@ -1,6 +1,9 @@
 {
   "name": "Jiashu Lu",
-  "subtitle": "PhD@Mathematics, NWPU;  Bs@Applied Mathematics, NWPU<br><a href=\"#\">Research for Computaional and Applied Mathematics</a><br><a href=\"#\"></a>",
+  "position": "Associate Professor",
+  "affiliation": "School of Mathematics, Xi'an University of Technology",
+  "affiliationUrl": "https://math.xaut.edu.cn/",
+  "field": "Computational and Applied Mathematics",
   "socialLinks": [
     {
       "type": "email",

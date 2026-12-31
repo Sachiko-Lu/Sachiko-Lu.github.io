@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 340" fill="none">
+  <defs>
+    <path id="petal" d="M0 0C-13-10-4-21 1-22L3-17 7-20Q14-8 0 0" fill="#ed7fa3"/>
+    <circle id="node" r="4" fill="#d94d82"/>
+  </defs>
+  <g stroke="#d76898" stroke-width="1">
+    <g opacity=".26">
+      <circle cx="327" cy="148" r="130" stroke-dasharray="5 6"/>
+      <circle cx="327" cy="148" r="174" stroke-dasharray="2 6"/>
+      <path d="M15 124 102 97 143 147 71 204 15 124M102 97 161 35 211 90 143 147 214 211 71 204 172 264 214 211 272 285M327 148 102 97M327 148 143 147M327 148 172 264M327 148 211 90M327 148 161 35M327 148 214 211M211 90 259 0M409 40 473 5 501 103 543 63 608 103M327 148 501 103 564 155 461 220 498 293M327 148 564 155 579 240 461 220 327 148 409 283 461 220M327 148 473 5M501 103 461 220"/>
+    </g>
+    <g opacity=".32" stroke-linecap="round">
+      <path d="M143 147 211 90 214 211Z M501 103 461 220 564 155Z"/>
+    </g>
+  </g>
+  <g opacity=".39">
+    <use href="#node" x="102" y="97"/><use href="#node" x="143" y="147"/><use href="#node" x="211" y="90"/>
+    <use href="#node" x="214" y="211"/><use href="#node" x="501" y="103"/><use href="#node" x="461" y="220"/>
+    <use href="#node" x="172" y="264"/><use href="#node" x="564" y="155"/><use href="#node" x="409" y="283"/>
+    <use href="#node" x="161" y="35"/><use href="#node" x="71" y="204"/><use href="#node" x="543" y="63"/>
+  </g>
+  <g opacity=".65">
+    <use href="#petal" transform="translate(94 50) rotate(58) scale(.8)"/>
+    <use href="#petal" transform="translate(196 122) rotate(-43) scale(.65)"/>
+    <use href="#petal" transform="translate(140 232) rotate(76) scale(.95)"/>
+    <use href="#petal" transform="translate(478 68) rotate(32) scale(.8)"/>
+    <use href="#petal" transform="translate(505 195) rotate(130)"/>
+    <use href="#petal" transform="translate(444 271) rotate(50) scale(.6)"/>
+  </g>
+</svg>
