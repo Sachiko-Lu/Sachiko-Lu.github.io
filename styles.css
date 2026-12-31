@@ -812,59 +812,89 @@ nav {
 
 /* Research Areas */
 .research-areas {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 2rem;
-    margin-top: 2rem;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
 }
 
 .research-area {
-    flex: 1;
-    min-width: 250px;
-    padding: 2rem;
-    background-color: var(--secondary-color);
-    border-radius: 4px;
-    text-align: center;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) clamp(4.5rem, 7.5vw, 6.5rem);
+    gap: 0.65rem 0.9rem;
+    align-content: start;
+    align-items: center;
+    padding: 1.25rem 1.5rem 1.5rem;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    background: linear-gradient(135deg, #fffdfe 45%, var(--secondary-color));
+    box-shadow: 0 3px 10px rgba(201, 67, 117, 0.08);
 }
 
-.research-area:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
-}
-
-.research-area i {
-    font-size: 2.5rem;
+.research-figure {
+    width: 100%;
     color: var(--primary-color);
-    margin-bottom: 1rem;
 }
 
 .research-area h3 {
-    font-size: 1.2rem;
-    margin-bottom: 1rem;
+    font-size: clamp(1.125rem, 1.7vw, 1.25rem);
+    line-height: 1.35;
+    letter-spacing: -0.015em;
+    text-wrap: balance;
 }
 
 .research-area p {
-    font-size: 0.9rem;
-    color: var(--light-text);
-    line-height: 1.5;
+    grid-column: 1 / -1;
+    color: #645159;
+    font-size: 0.975rem;
+    line-height: 1.65;
+    text-wrap: pretty;
 }
 
-.research-list {
-    text-align: left;
-    padding-left: 1.2rem;
-    margin-bottom: 0;
+.research-area .research-question {
+    color: #a83461;
+    font-weight: 600;
+    line-height: 1.45;
+    text-wrap: balance;
 }
 
-.research-list li {
-    font-size: 0.9rem;
-    color: var(--light-text);
-    line-height: 1.5;
-    margin-bottom: 0.8rem;
+@media (min-width: 901px) {
+    .research-area {
+        grid-row: span 3;
+        grid-template-rows: subgrid;
+    }
+
+    .research-area p {
+        align-self: start;
+    }
 }
 
-.research-list li strong {
-    color: var(--text-color);
+@media (max-width: 900px) {
+    .research-areas {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .research-area {
+        grid-template-columns: minmax(0, 1fr) 3.75rem;
+        padding: 1rem;
+        gap: 0.75rem;
+    }
+
+    .research-area h3 {
+        font-size: 1.075rem;
+    }
+}
+
+@media (max-width: 380px) {
+    .research-area {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .research-figure {
+        display: none;
+    }
 }
 
 /* Education Timeline */
@@ -1510,10 +1540,6 @@ footer {
     
     .profile-image {
         align-self: center;
-    }
-    
-    .research-areas {
-        flex-direction: column;
     }
 }
 
